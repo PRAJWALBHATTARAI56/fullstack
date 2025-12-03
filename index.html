@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prajwal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress">
+    <div id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Single floating menu button + dropdown menu -->
+  <button id="menu-button" class="menu-toggle" aria-expanded="false" aria-label="Open navigation">
+    ☰
+  </button>
+
+  <div id="menu-panel" class="menu-panel" aria-hidden="true">
+    <ul class="menu-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero section (no nav bar inside) -->
+  <header id="hero">
+    <!-- Optional video background -->
+    <video
+      id="video-background"
+      autoplay
+      muted
+      loop
+      playsinline
+    >
+      <source src="seen.io_OyDjVRdh4VD3jh2Bjm3y.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+
+    <div id="home" class="hero-content">
+      <p class="eyebrow">Frontend Developer</p>
+      <h1>Hello, I'm <span>Prajwal</span></h1>
+      <p class="hero-text">
+        I build modern, responsive and accessible web experiences that focus on clarity,
+        performance and clean design.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn ghost">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- About -->
+    <section id="about">
+      <h2>About</h2>
+      <div class="about-container">
+        <img
+          src="download.jpeg"
+          class="profile-img"
+          alt="Portrait of Prajwal"
+        />
+        <p class="description">
+          Hi, I'm Prajwal, a dedicated developer who loves solving complex problems and building
+          modern web applications. I enjoy creating projects that blend creativity with precision
+          and feel great on any device.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <p class="section-intro">
+        A couple of recent projects that show how I approach UI, UX and functionality.
+      </p>
+
+      <div id="projects-grid">
+        <article class="project-card">
+          <h3>BMI Calculator</h3>
+          <p>
+            A responsive BMI calculator that allows users to quickly check their body mass index
+            with a simple interface.
+          </p>
+          <a
+            href="calculator/index.html"
+            class="project-link"
+            target="_blank"
+            rel="noopener"
+          >
+            View Project
+          </a>
+        </article>
+
+        <article class="project-card">
+          <h3>Weather App</h3>
+          <p>
+            A weather application that pulls real-time data and displays clear, minimal weather
+            information for any city.
+          </p>
+          <a
+            href="weather/index.html"
+            class="project-link"
+            target="_blank"
+            rel="noopener"
+          >
+            View Project
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="section-intro">
+        Want to collaborate or have a question? Send me a message below.
+      </p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            required
+            autocomplete="name"
+            placeholder="Enter your full name"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            autocomplete="email"
+            placeholder="you@example.com"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            required
+            placeholder="Type your message..."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn primary">Send Message</button>
+        <div id="form-message" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Prajwal. All rights reserved.</p>
+  </footer>
+</body>
+</html>
